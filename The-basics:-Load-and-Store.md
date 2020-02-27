@@ -20,7 +20,7 @@ Standard operation size is int16 (aka 'word' in 68000 oldspeak) but you can use 
 
 # ldc
 ## Load value (cached)
-I hate to go into optimization business right away but this command needs to be on this page. This is an alternative to **ld** but instead of the stack it loads the value into d0. **ld.l** for int32 operation.
+I hate to go into optimization business right away but this command needs to be on this page. This is an alternative to **ld** but instead of the stack it loads the value into d0. **ldc.l** for int32 operation.
 
     ldc #$abcd                       ; load constant value 
     ldc d2                           ; load value from register d2
