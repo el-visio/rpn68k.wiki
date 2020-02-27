@@ -8,7 +8,7 @@ The **ld** command loads a value to the stack to be operated. The argument can b
     ld #$abcd                       ; load constant value 
     ld d2                           ; load value from register d2
     ld relative_memory_address(pc)  ; load value from memory (pc-relative)
-    ld struct_member(a0)            ; load value from memory relative to a pointer in address register
+    ld struct_member(a0)            ; load value from memory relative to a pointer in a0
     ld (a1)+                        ; load value from memory buffer then increment pointer
     ... and so on
 
