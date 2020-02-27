@@ -3,7 +3,7 @@
 Computers are machines that take some data, apply operations then store the data. In reverse polish notation you first _load the values_ in the stack, then apply operations, then _store the result_ - or use it as an input value for other operations.
 
 # ld <addr>
-## Load value to stack
+### Load value to stack
 The **ld** command loads a value to the stack to be operated. The argument can be any 68000 addressing mode which you already know, like:
 
     ld #$abcd                       ; load constant value 
@@ -19,7 +19,7 @@ Standard operation size is int16 (aka 'word' in 68000 oldspeak) but you can use 
 
 
 # ldc
-## Load value (cached)
+### Load value (cached)
 I hate to go into optimization business right away but this command needs to be on this page. This is an alternative to **ld** but instead of the stack it loads the value into d0. **ldc.l** for int32 operation.
 
     ldc #$abcd                       ; load constant value 
@@ -37,7 +37,7 @@ Don't think about this too much right away, continue learning about rpn68k and l
 
 
 # sto <addr>
-## Store value
+### Store value
 This is the complementary command. You probably did some operations between and want to store the result:
 
     sto d2                 ; store value to register d2
