@@ -1,4 +1,4 @@
-# The philosophy of rpn68k
+### The philosophy of rpn68k
 
 The target audience of rpn68k is people who already know how to program the 68000 and some high level language - experience with reverse polish notation is _totally NOT needed_, you'll get it soon enough. If you don't have any ASM experience but are feeling adventurous then rpn68k will be smoother experience than diving into vanilla 68000 but you still need to learn some things about the CPU itself.
 
@@ -11,7 +11,7 @@ You will still need the know about 68000 registers and addressing modes. These a
 
 Computers are machines that take some data, apply operations then store the data. In reverse polish notation you first _load the values_ in the stack, then apply operations, then _store the result_ - or use it as an input value for other operations.
 
-### ld <addr>
+# ld <addr>
 The *ld* command loads a value to the stack to be operated. The argument can be any 68000 addressing mode which you already know, like:
 
     ld #$abcd                       ; load constant value 
@@ -25,7 +25,7 @@ Looks familiar, right? It's alien asm command but you know what's going in there
 
 Standard operation size is int16 (aka 'word' in 68000 oldspeak) but you can use *ld.l* for loading an int32 - just remember to use the right size for the arithmetic operations too. 
 
-### sto <addr>
+# sto <addr>
 This is the complementary command. You probably did some operations between and want to store the result:
     sto d2                 ; store value to register d2
     sto struct_member(a0)  ; store value to memory relative to a pointer in address register
@@ -36,4 +36,4 @@ Naturally *sto.l* is used to store int32 values.
 
 ## Are you feeling it?
 
-So, that isn't so weird is it? You now know how to get that data to the stack. Next, let's see how you operate with that data!
+So, that isn't so weird is it? You now know how to get that data to the stack and how to get it out. Next, let's see how you operate with that data!
