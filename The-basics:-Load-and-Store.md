@@ -20,7 +20,7 @@ Standard operation size is int16 (aka 'word' in 68000 oldspeak) but you can use 
 
 # ldc
 ### Load value (cached)
-I hate to go into optimization business right away but this command needs to be on this page. This is an alternative to **ld** but instead of the stack it loads the value into d0. **ldc.l** for int32 operation.
+I hate to go into optimization business right away but this command needs to be on this page. This is an alternative to **ld** but instead of the stack it loads the value into d0.
 
     ldc #$abcd                       ; load constant value 
     ldc d2                           ; load value from register d2
@@ -34,6 +34,8 @@ In rpn68k the d0 register has a special purpose as _the cached top of stack_ - b
 If d0 used to contain old top of stack it will be pushed to the actual stack in memory, all this stuff is automated with the rpn68k macros. **ld** and **ldc** can be used interchangeably and your application will do all the same things. _You can't mess up here_, the only difference is in execution speed.
 
 Don't think about this too much right away, continue learning about rpn68k and later read Optimization: rpn68k best practices. 
+
+And naturally you can use **ldc.l** for int32 operation.
 
 
 # sto <addr>
