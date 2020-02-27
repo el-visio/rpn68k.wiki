@@ -1,12 +1,3 @@
-### The philosophy of rpn68k
-
-The target audience of rpn68k is people who already know how to program the 68000 and some high level language - experience with reverse polish notation is _totally NOT needed_, you'll get it soon enough. If you don't have any ASM experience but are feeling adventurous then rpn68k will be smoother experience than diving into vanilla 68000 but you still need to learn some things about the CPU itself.
-
-So, rpn68k is basically a wrapper that abstracts away the boilerplate from assembly programming and adds automation that helps with implementing arithmetic operations and the application structure. We all know that GOTO is evil, so rpn68k helps to implement the program flow in ways that you know from c or python etc. If / Else / Endif instead of branching around. 
-
-You will still need the know about 68000 registers and addressing modes. These are not abstracted away by rpn68k, it's just here to make your experience less repetitive. As an assembly programmer you will still have total control on how you want to utilize the CPU resources - and this is probably why you are interested in asm programming anyway. These days people have no need to use assembly language unless they REALLY want to. I know I want to!
-
-
 ## Stack operations
 
 Computers are machines that take some data, apply operations then store the data. In reverse polish notation you first _load the values_ in the stack, then apply operations, then _store the result_ - or use it as an input value for other operations.
