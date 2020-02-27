@@ -46,7 +46,7 @@ This is the complementary command. You probably did some operations between and 
     sto struct_member(a0)  ; store value to memory relative to a pointer in address register
     sto (a1)+              ; store value to memory buffer then increment pointer
 
-Naturally **sto.l** is used to store int32 values - just make sure that top of stack actually is int32, for converting the data size you need to use other methods.
+To store int32 values use **sto.l** - just make sure that top of stack actually is int32, for converting the data size you need to use other methods.
 
 
 ## Are you feeling it?
