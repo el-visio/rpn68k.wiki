@@ -1,4 +1,4 @@
-The target audience of rpn68k is people who already know how to program the 68000 and some high level language - experience with reverse polish notation is _totally NOT needed_, you'll get it soon enough. If you don't have any ASM experience but are feeling adventurous then rpn68k will be smoother experience than diving into vanilla 68000 but you still need to learn some things about the CPU itself.
+The target audience of rpn68k is people who already know how to program the 68000 and some high level language - experience with reverse polish notation is _totally NOT needed_, you'll get it soon enough. If you don't have any ASM experience but are feeling adventurous then rpn68k should be a smoother experience than diving into vanilla 68000 but you still need to learn some things about the CPU itself.
 
 So, rpn68k is basically a wrapper that abstracts away the boilerplate from assembly programming and adds automation that helps with implementing arithmetic operations and the application structure. We all know that GOTO is evil, so rpn68k helps to create the program flow in ways that you know from c or python etc. If / Else / Endif instead of branching around. 
 
